@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "craftcity:bronze_coin",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "bronze_coin"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "item.craftcity:bronze_coin.name"
+      }
+    }
+  }
+}

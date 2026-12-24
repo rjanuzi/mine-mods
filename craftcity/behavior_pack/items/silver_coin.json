@@ -2,7 +2,7 @@
   "format_version": "1.20.60",
   "minecraft:item": {
     "description": {
-      "identifier": "craftcity:moeda_de_1_real",
+      "identifier": "craftcity:silver_coin",
       "menu_category": {
         "category": "items"
       }
@@ -10,11 +10,11 @@
     "components": {
       "minecraft:icon": {
         "textures": {
-          "default": "moeda_de_1_real"
+          "default": "silver_coin"
         }
       },
       "minecraft:display_name": {
-        "value": "item.craftcity:moeda_de_1_real.name"
+        "value": "item.craftcity:silver_coin.name"
       }
     }
   }

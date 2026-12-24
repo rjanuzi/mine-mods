@@ -1,9 +1,9 @@
 # Minecraft Bedrock Add-On Development
 
-These instructions apply throughout this repository. Minecraft: Bedrock Edition uses
-Add-Ons (resource packs, behavior packs, and optional scripts), not Java Edition
-mods or server-plugin APIs. Keep changes focused, preserve existing content, and
-use the simplest data-driven solution that meets the requirement.
+Minecraft: Bedrock Edition uses Add-Ons (resource packs, behavior packs, and
+optional scripts), not Java Edition mods or server-plugin APIs. Keep changes
+focused, preserve existing content, and use the simplest data-driven solution
+that meets the requirement.
 
 This guide summarizes the main practices from Microsoft's Creator Documentation.
 It is a starting point, not a substitute for checking version-sensitive component
@@ -68,7 +68,7 @@ behavior pack/
 - Follow the exact directory, filename, identifier, and JSON shape required by
   the content type. JSON references inside packs use forward slashes even on
   Windows; filesystem paths in Windows commands use backslashes.
-- Use a project namespace such as `craftcity:example` for new identifiers.
+- Use an add-on namespace such as `my_addon:example` for new identifiers.
   Keep IDs consistent across definitions and references. Reserve `minecraft:`
   for vanilla content or deliberate overrides.
 - Content files often have their own `format_version`, separate from the pack
@@ -216,8 +216,8 @@ behavior pack/
   and use creative mode and cheats only when needed. Microsoft's Creator Tools
   tutorial also describes **Run > Flat World with Packs**, which generates a
   world for import; the imported world is then selected in Minecraft. Never send
-  repository contents to an external service without authorization.
-- Validate JSON and cross-file references, then run any relevant repository
+  project contents to an external service without authorization.
+- Validate JSON and cross-file references, then run any relevant project
   tests/builds. Load the pack in the target Minecraft version and exercise the
   actual feature, including both normal and relevant edge cases.
 - Enable **Content Log File** and/or **Content Log GUI** in Minecraft's Creator
@@ -228,16 +228,6 @@ behavior pack/
 - For troubleshooting, check pack root layout, manifest UUIDs and versions,
   dependencies, activation, format versions, identifiers, texture keys and
   paths, pack priority, target game version, and the Content Log.
-
-## Repository-specific notes
-
-- `craftcity/` contains the resource pack at its root and a separate behavior
-  pack in `craftcity/behavior_pack/`. The `craftcity:moeda_de_1_real` item
-  references the resource pack's `moeda_de_1_real` texture key.
-- `craftcity/install.bat` deploys both packs to the Windows stable development
-  folders. It removes existing folders named `craftcity` from all three
-  development pack directories before copying; inspect its effects and warn the
-  user before running it against a real installation.
 
 ## References for details and version checks
 

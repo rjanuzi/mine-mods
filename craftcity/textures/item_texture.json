@@ -2,8 +2,14 @@
 	"resource_pack_name": "vanilla",
 	"texture_name": "atlas.items",
 	"texture_data": {
-		"moeda_de_1_real": {
-			"textures": "textures/items/moeda_de_1_real"
+		"gold_coin": {
+			"textures": "textures/items/gold_coin"
+		},
+		"silver_coin": {
+			"textures": "textures/items/silver_coin"
+		},
+		"bronze_coin": {
+			"textures": "textures/items/bronze_coin"
 		}
 	}
 }
