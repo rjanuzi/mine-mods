@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "craftcity:moeda_de_1_real",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "moeda_de_1_real"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "item.craftcity:moeda_de_1_real.name"
+      }
+    }
+  }
+}

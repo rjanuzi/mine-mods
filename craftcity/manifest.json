@@ -1,0 +1,20 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "CraftCity",
+    "description": "A resource pack for CraftCity.",
+    "uuid": "10390d42-6944-4a8d-a1fd-7ab12a28d6a6",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+	"metadata": {
+		"authors": ["Mona", "Rafa"]
+	},
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "73490b14-f889-40d7-bbc5-56e1b363da2f",
+      "version": [1, 0, 0]
+    }
+  ]
+}
